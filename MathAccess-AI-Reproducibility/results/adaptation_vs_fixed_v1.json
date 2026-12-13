@@ -1,0 +1,123 @@
+{
+  "experiment": "adaptive_vs_fixed_configuration_software_comparison",
+  "profiles": 5,
+  "task": "explain the fraction in a fixed expression",
+  "adaptive": {
+    "summary": {
+      "profile_configuration_matches": 5,
+      "profile_configuration_match_rate": 1.0,
+      "distinct_strategies": 4,
+      "strategy_counts": {
+        "audio_plus_verbal": 1,
+        "full_multimodal": 2,
+        "tactile_plus_verbal": 1,
+        "verbal_only": 1
+      }
+    },
+    "profile_results": [
+      {
+        "profile": "beginner",
+        "strategy": "audio_plus_verbal",
+        "verbosity": "detailed",
+        "pace": "patient",
+        "preferred_modality": "audio",
+        "knowledge_level": 0.25,
+        "profile_configuration_match": true
+      },
+      {
+        "profile": "intermediate",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": true
+      },
+      {
+        "profile": "expert",
+        "strategy": "tactile_plus_verbal",
+        "verbosity": "concise",
+        "pace": "fast",
+        "preferred_modality": "tactile",
+        "knowledge_level": 0.9,
+        "profile_configuration_match": true
+      },
+      {
+        "profile": "stressed_beginner",
+        "strategy": "full_multimodal",
+        "verbosity": "detailed",
+        "pace": "patient",
+        "preferred_modality": "audio",
+        "knowledge_level": 0.25,
+        "profile_configuration_match": true
+      },
+      {
+        "profile": "stressed_expert",
+        "strategy": "full_multimodal",
+        "verbosity": "concise",
+        "pace": "fast",
+        "preferred_modality": "tactile",
+        "knowledge_level": 0.9,
+        "profile_configuration_match": true
+      }
+    ]
+  },
+  "non_adaptive_fixed_baseline": {
+    "summary": {
+      "profile_configuration_matches": 1,
+      "profile_configuration_match_rate": 0.2,
+      "distinct_strategies": 1,
+      "strategy_counts": {
+        "verbal_only": 5
+      }
+    },
+    "profile_results": [
+      {
+        "profile": "beginner",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": false
+      },
+      {
+        "profile": "intermediate",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": true
+      },
+      {
+        "profile": "expert",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": false
+      },
+      {
+        "profile": "stressed_beginner",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": false
+      },
+      {
+        "profile": "stressed_expert",
+        "strategy": "verbal_only",
+        "verbosity": "normal",
+        "pace": "normal",
+        "preferred_modality": "verbal",
+        "knowledge_level": 0.55,
+        "profile_configuration_match": false
+      }
+    ]
+  },
+  "scope_note": "Deterministic software configuration test only; not a human-subject study and not evidence of improved learning outcomes."
+}

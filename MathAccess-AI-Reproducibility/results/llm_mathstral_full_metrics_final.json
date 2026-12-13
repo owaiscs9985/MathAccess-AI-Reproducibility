@@ -1,0 +1,82 @@
+{
+  "simple_algebraic": {
+    "precision": 83.3,
+    "recall": 90.9,
+    "f1": 87.0,
+    "tp": 20,
+    "fp": 4,
+    "fn": 2
+  },
+  "fractions": {
+    "precision": 77.1,
+    "recall": 100.0,
+    "f1": 87.1,
+    "tp": 27,
+    "fp": 8,
+    "fn": 0
+  },
+  "powers_indices": {
+    "precision": 81.8,
+    "recall": 62.1,
+    "f1": 70.6,
+    "tp": 18,
+    "fp": 4,
+    "fn": 11
+  },
+  "complex_nested": {
+    "precision": 63.2,
+    "recall": 75.0,
+    "f1": 68.6,
+    "tp": 24,
+    "fp": 14,
+    "fn": 8
+  },
+  "edge_cases": {
+    "precision": 73.1,
+    "recall": 79.2,
+    "f1": 76.0,
+    "tp": 19,
+    "fp": 7,
+    "fn": 5
+  },
+  "matrices": {
+    "precision": 75.0,
+    "recall": 95.5,
+    "f1": 84.0,
+    "tp": 21,
+    "fp": 7,
+    "fn": 1
+  },
+  "limits": {
+    "precision": 68.9,
+    "recall": 68.9,
+    "f1": 68.9,
+    "tp": 31,
+    "fp": 14,
+    "fn": 14
+  },
+  "integrals": {
+    "precision": 54.8,
+    "recall": 76.7,
+    "f1": 63.9,
+    "tp": 23,
+    "fp": 19,
+    "fn": 7
+  },
+  "piecewise": {
+    "precision": 81.1,
+    "recall": 91.5,
+    "f1": 86.0,
+    "tp": 43,
+    "fp": 10,
+    "fn": 4
+  },
+  "multivariable": {
+    "precision": 71.7,
+    "recall": 71.7,
+    "f1": 71.7,
+    "tp": 33,
+    "fp": 13,
+    "fn": 13
+  }
+}

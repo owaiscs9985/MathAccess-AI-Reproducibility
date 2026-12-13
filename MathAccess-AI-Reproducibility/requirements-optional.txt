@@ -1,0 +1,2 @@
+# Only needed if explicitly enabling the optional Groq natural-language-to-LaTeX path.
+groq>=0.9

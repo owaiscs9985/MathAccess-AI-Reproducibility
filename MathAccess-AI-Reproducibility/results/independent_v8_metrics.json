@@ -1,0 +1,1993 @@
+{
+  "parser": "SemanticDecomposerV8",
+  "taxonomy_policy": "expression-only-v2",
+  "evaluation_scope": "expression-level taxonomy label presence/absence",
+  "n_expressions": 100,
+  "tp": 417,
+  "fp": 2,
+  "fn": 4,
+  "micro_precision": 0.9952267303102625,
+  "micro_recall": 0.9904988123515439,
+  "micro_f1": 0.9928571428571429,
+  "macro_f1": 0.9928084883707984,
+  "exact_label_set_matches": 94,
+  "exact_label_set_agreement": 0.94,
+  "per_label": {
+    "Cases": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "Derivative": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    },
+    "Fraction": {
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 31
+    },
+    "Function": {
+      "tp": 37,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9736842105263158,
+      "recall": 1.0,
+      "f1": 0.9866666666666666,
+      "support": 37
+    },
+    "Group": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.88,
+      "f1": 0.9361702127659575,
+      "support": 25
+    },
+    "Integral": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "Limit": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "Matrix": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "Number": {
+      "tp": 52,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9811320754716981,
+      "recall": 1.0,
+      "f1": 0.9904761904761905,
+      "support": 52
+    },
+    "Operator": {
+      "tp": 73,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9864864864864865,
+      "f1": 0.9931972789115647,
+      "support": 74
+    },
+    "Subscript": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "Superscript": {
+      "tp": 43,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 43
+    },
+    "Variable": {
+      "tp": 97,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 97
+    }
+  },
+  "expression_details": [
+    {
+      "expression_id": "Z-001",
+      "category": "algebra",
+      "gold_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-002",
+      "category": "algebra",
+      "gold_labels": [
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-003",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-004",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-005",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-006",
+      "category": "algebra",
+      "gold_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-007",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-008",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-009",
+      "category": "algebra",
+      "gold_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-010",
+      "category": "algebra",
+      "gold_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-011",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-012",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-013",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-014",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-015",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-016",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-017",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-018",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-019",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-020",
+      "category": "fractions",
+      "gold_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-021",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-022",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-023",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-024",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Group",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [
+        "Group"
+      ],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-025",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Fraction",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-026",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-027",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-028",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-029",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-030",
+      "category": "powers_indices",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": [
+        "Number"
+      ]
+    },
+    {
+      "expression_id": "Z-031",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-032",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-033",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-034",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-035",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-036",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-037",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-038",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-039",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-040",
+      "category": "functions",
+      "gold_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-041",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Group",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Group",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-042",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-043",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-044",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-045",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Function",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": [
+        "Function"
+      ]
+    },
+    {
+      "expression_id": "Z-046",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Function",
+        "Group",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Function",
+        "Group",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-047",
+      "category": "derivatives",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-048",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-049",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Group",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Group",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-050",
+      "category": "derivatives",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-051",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-052",
+      "category": "matrices",
+      "gold_labels": [
+        "Function",
+        "Matrix",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Matrix",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-053",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-054",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-055",
+      "category": "matrices",
+      "gold_labels": [
+        "Function",
+        "Matrix",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Matrix",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-056",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-057",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Number"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-058",
+      "category": "matrices",
+      "gold_labels": [
+        "Function",
+        "Matrix",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Matrix",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-059",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-060",
+      "category": "matrices",
+      "gold_labels": [
+        "Matrix",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Matrix",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-061",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-062",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Group",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Group",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-063",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Function",
+        "Limit",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Function",
+        "Limit",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-064",
+      "category": "limits",
+      "gold_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-065",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Group",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Group",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-066",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-067",
+      "category": "limits",
+      "gold_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-068",
+      "category": "limits",
+      "gold_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Limit",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-069",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-070",
+      "category": "limits",
+      "gold_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Limit",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-071",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-072",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-073",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-074",
+      "category": "integrals",
+      "gold_labels": [
+        "Function",
+        "Integral",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Integral",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-075",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-076",
+      "category": "integrals",
+      "gold_labels": [
+        "Fraction",
+        "Function",
+        "Integral",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Fraction",
+        "Function",
+        "Integral",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-077",
+      "category": "integrals",
+      "gold_labels": [
+        "Integral",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Integral",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-078",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-079",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-080",
+      "category": "integrals",
+      "gold_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Integral",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-081",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-082",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-083",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-084",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-085",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-086",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-087",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-088",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Group",
+        "Number",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-089",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Group",
+        "Number",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Variable"
+      ],
+      "missing_labels": [
+        "Group"
+      ],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-090",
+      "category": "piecewise",
+      "gold_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Cases",
+        "Function",
+        "Number",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [
+        "Operator"
+      ],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-091",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Group",
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [
+        "Group"
+      ],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-092",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-093",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Function",
+        "Group",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Group",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-094",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-095",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-096",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Function",
+        "Group",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Group",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-097",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-098",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Group",
+        "Operator",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Group",
+        "Operator",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-099",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Function",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Function",
+        "Operator",
+        "Superscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    },
+    {
+      "expression_id": "Z-100",
+      "category": "multivariable_vectors",
+      "gold_labels": [
+        "Derivative",
+        "Fraction",
+        "Function",
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "predicted_labels": [
+        "Derivative",
+        "Fraction",
+        "Function",
+        "Operator",
+        "Subscript",
+        "Variable"
+      ],
+      "missing_labels": [],
+      "extra_labels": []
+    }
+  ],
+  "limitations": [
+    "Does not establish complete AST topology correctness.",
+    "Does not assess mathematical equivalence.",
+    "Does not measure accessibility benefits or learning outcomes."
+  ]
+}

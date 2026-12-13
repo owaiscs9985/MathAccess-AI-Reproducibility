@@ -1,0 +1,4 @@
+cff-version: 1.2.0
+message: "If you use this software or evaluation dataset, please cite the associated MathAccess-AI paper. Replace this placeholder with the final bibliographic record and DOI when available."
+title: "MathAccess-AI: An Adaptive Multimodal Framework for Accessible Mathematical Learning"
+type: software
